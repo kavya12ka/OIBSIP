@@ -45,7 +45,7 @@ The CSV is not included in this repo. Download `OnlineRetail.csv` from Kaggle an
 
 The mean is far above the median on every metric, so a small number of big spenders pull the averages up. This is why a log transform is needed before clustering.
 
-![Distributions](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/01_clv_freq_aov_distributions.png)
+![Distributions](01_clv_freq_aov_distributions.png)
 
 ## Choosing K
 
@@ -59,7 +59,7 @@ The elbow curve drops steeply to K = 2 and flattens after K = 4.
 
 K = 2 scores highest but only separates active from inactive customers, which is too coarse for targeted marketing. K = 3 and K = 4 score almost the same, so **K = 4** adds an extra useful segment at no statistical cost. Hierarchical clustering with 4 clusters scored 0.280, below K-Means at 0.338.
 
-![Silhouette](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/04_silhouette.png)
+![Silhouette](PyProjects\practicedata\internship\oasis_eda\customer segmentation/04_silhouette.png)
 
 ## Results
 
