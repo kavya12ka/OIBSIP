@@ -45,11 +45,11 @@ The CSV is not included in this repo. Download `OnlineRetail.csv` from Kaggle an
 
 The mean is far above the median on every metric, so a small number of big spenders pull the averages up. This is why a log transform is needed before clustering.
 
-![Distributions](images/01_clv_freq_aov_distributions.png)
+![Distributions](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/01_clv_freq_aov_distributions.png)
 
 ## Choosing K
 
-![Elbow](images/03_elbow.png)
+![Elbow](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/03_elbow.png)
 
 The elbow curve drops steeply to K = 2 and flattens after K = 4.
 
@@ -59,11 +59,11 @@ The elbow curve drops steeply to K = 2 and flattens after K = 4.
 
 K = 2 scores highest but only separates active from inactive customers, which is too coarse for targeted marketing. K = 3 and K = 4 score almost the same, so **K = 4** adds an extra useful segment at no statistical cost. Hierarchical clustering with 4 clusters scored 0.280, below K-Means at 0.338.
 
-![Silhouette](images/04_silhouette.png)
+![Silhouette](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/04_silhouette.png)
 
 ## Results
 
-![Cluster scatter plots](images/06_cluster_scatter.png)
+![Cluster scatter plots](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/06_cluster_scatter.png)
 
 ### Cluster profile
 
@@ -74,9 +74,9 @@ K = 2 scores highest but only separates active from inactive customers, which is
 | 2 | **Recent Low-Spend** | 837 | 19.3% | 17.7 | 2.2 | 557.3 | 5.2% |
 | 1 | **Lapsed / Low Value** | 1,622 | 37.4% | 181.5 | 1.3 | 341.0 | 6.2% |
 
-![Heatmap](images/07_cluster_heatmap.png)
+![Heatmap](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/07_cluster_heatmap.png)
 
-![Customers per cluster](images/08_customers_per_cluster.png)
+![Customers per cluster](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/08_customers_per_cluster.png)
 
 ## Recommended Marketing Actions
 
