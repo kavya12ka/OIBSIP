@@ -74,9 +74,9 @@ K = 2 scores highest but only separates active from inactive customers, which is
 | 2 | **Recent Low-Spend** | 837 | 19.3% | 17.7 | 2.2 | 557.3 | 5.2% |
 | 1 | **Lapsed / Low Value** | 1,622 | 37.4% | 181.5 | 1.3 | 341.0 | 6.2% |
 
-![Heatmap](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/07_cluster_heatmap.png)
+![Heatmap](\07_cluster_heatmap.png)
 
-![Customers per cluster](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/08_customers_per_cluster.png)
+![Customers per cluster](08_customers_per_cluster.png)
 
 ## Recommended Marketing Actions
 
