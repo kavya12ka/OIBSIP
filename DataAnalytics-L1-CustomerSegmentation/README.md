@@ -49,7 +49,7 @@ The mean is far above the median on every metric, so a small number of big spend
 
 ## Choosing K
 
-![Elbow](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/03_elbow.png)
+![Elbow](C:/PyProjects/practicedata/internship/oasis_eda/customer segmentation/03_elbow.png)
 
 The elbow curve drops steeply to K = 2 and flattens after K = 4.
 
