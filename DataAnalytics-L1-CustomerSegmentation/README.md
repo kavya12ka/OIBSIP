@@ -49,7 +49,7 @@ The mean is far above the median on every metric, so a small number of big spend
 
 ## Choosing K
 
-![Elbow](C:/PyProjects/practicedata/internship/oasis_eda/customer segmentation/03_elbow.png)
+![Elbow](03_elbow.png)
 
 The elbow curve drops steeply to K = 2 and flattens after K = 4.
 
@@ -59,11 +59,11 @@ The elbow curve drops steeply to K = 2 and flattens after K = 4.
 
 K = 2 scores highest but only separates active from inactive customers, which is too coarse for targeted marketing. K = 3 and K = 4 score almost the same, so **K = 4** adds an extra useful segment at no statistical cost. Hierarchical clustering with 4 clusters scored 0.280, below K-Means at 0.338.
 
-![Silhouette](PyProjects\practicedata\internship\oasis_eda\customer segmentation/04_silhouette.png)
+![Silhouette](04_silhouette.png)
 
 ## Results
 
-![Cluster scatter plots](C:\PyProjects\practicedata\internship\oasis_eda\customer segmentation/06_cluster_scatter.png)
+![Cluster scatter plots](06_cluster_scatter.png)
 
 ### Cluster profile
 
